@@ -1,0 +1,19 @@
+# --- Secrets: never commit API keys ---
+.env
+.env.*
+.streamlit/secrets.toml
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# --- OS / editor ---
+.DS_Store
+.vscode/
+
+# --- Data / model artifacts (optional: keep large binaries out of git) ---
+# data/raw_clips/
+# data/sequences/

@@ -1,0 +1,9 @@
+# Dashboard + recognition pipeline. Used by Streamlit Community Cloud too.
+streamlit>=1.30
+streamlit-webrtc>=0.47
+av>=10
+torch>=2.0
+mediapipe==0.10.14
+numpy<2.3
+opencv-python-headless>=4.8
+gTTS>=2.5

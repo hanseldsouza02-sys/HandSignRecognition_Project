@@ -1,0 +1,15 @@
+# Local dev environment (macOS, with GUI + training deps).
+# Pinned to the versions the project was validated against.
+# NOTE: uses full opencv-python (GUI) so data_collector.py / predict_sentence.py
+# can call cv2.imshow. requirements.txt keeps opencv-python-headless for the
+# Streamlit Cloud deploy, which has no display.
+torch==2.12.1
+mediapipe==0.10.14
+numpy==2.2.6
+opencv-python==5.0.0.93
+streamlit==1.59.0
+streamlit-webrtc==0.75.0
+av==16.1.0
+gTTS==2.5.4
+scikit-learn==1.7.2
+matplotlib==3.10.9
